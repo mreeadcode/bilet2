@@ -1,0 +1,35 @@
+﻿
+
+
+@model CreateVM
+
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" class="form-control" id="Name">
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Category">Category</label>
+        <input asp-for="Category" class="form-control" id="Category">
+        <span asp-validation-for="Category" class="text-danger"></span>
+
+    </div>
+    <div class="form-group">
+        <label asp-for="OldPrice">Old Price</label>
+        <input asp-for="OldPrice" class="form-control" id="OldPrice">
+        <span asp-validation-for="OldPrice" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="NewPrice">New Price</label>
+        <input asp-for="NewPrice" class="form-control" id="NewPrice">
+        <span asp-validation-for="NewPrice" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Photo">Photo</label>
+        <input asp-for="Photo" id="Photo">
+        <span asp-validation-for="Photo" class="text-danger"></span>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
